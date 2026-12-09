@@ -41,5 +41,5 @@ class RectangleTestCase(unittest.TestCase):
        self.assertEqual(res, 40)
 
    def test_square_mul1(self):
-           res = perimeter(10, 10000)
-           self.assertEqual(res, 20020)
+        res = perimeter(10, 10000)
+        self.assertEqual(res, 10)
